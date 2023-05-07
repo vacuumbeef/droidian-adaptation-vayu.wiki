@@ -55,7 +55,7 @@ Create gtk.css file in `~/.config/gtk-3.0/` directory with the following content
 
 ### Wider keyboard with comma on the main view
 I made slightly customized us and ru layouts for squeekboard.
-It's a little wider than original, so it extends to the edges of the screen and also have comma key on the default layout, so you don't need to switch to numbers to type that.
+It's a little wider than original, so it extends to the edges of the screen and also have comma key on the default layout, so you don't need to switch to numbers to type it.
 
 To use it you need to download corresponding yaml file from this [repo](https://github.com/vacuumbeef/squeekboard-custom-layouts/tree/main).
 
