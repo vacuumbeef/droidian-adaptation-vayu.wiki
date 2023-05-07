@@ -1,9 +1,11 @@
 # Installation guide
 It is expected that you already [unlocked bootloader](https://forum.xda-developers.com/t/guide-unlock-root-how-to-unlock-bootloader-flash-arrowos-v11-0-rom-and-root-xiaomi-poco-x3-pro.4267623/) and installed [TWRP](https://dl.twrp.me/vayu/) or maybe any other recovery capable of flashing zips.
 
+I also making a list of better apps to use, it's small for now, but you can check it out here.
+
 ## Preparations
 1. Download Lineage and adaptation from the latest [release](https://github.com/vacuumbeef/droidian-adaptation-vayu/releases).
-2. Download Droidian from [here](https://github.com/droidian-images/droidian/releases) (droidian-OFFICIAL-phosh-phone-rootfs-api30-arm64)
+2. Download latest stable Droidian rootfs from [here](https://github.com/droidian-images/droidian/releases) (droidian-OFFICIAL-phosh-phone-rootfs-api30-arm64). You can also download devtools to have additional features, out-of-the-box ssh for example, so it's recommended.
 3. Place everything on your SD card, or just in some directory if you want to adb sideload.
 
 **Do not use usb 3.0 ports for sideloading, it can lead to problems**
@@ -12,12 +14,12 @@ It is expected that you already [unlocked bootloader](https://forum.xda-develope
 1. Reboot into TWRP
 2. Factory reset, format data
 3. Flash (or sideload) Lineage
-4. Flash (or sideload) Droidian
+4. Flash (or sideload) Droidian rootfs and devtools.
 5. Flash (or sideload) adaptation
 6. Reboot
 7. While booting do not press anything. After POCO logo, the Droidian logo will appear very shortly and disappear after a second or two, wait and do not press anything. The password is 1234.
 
-## After install
+### After install
 1. Go to Software -> Updates, refresh, download and install updates.
 2. Go to terminal
 3. Enable batman service - `sudo systemctl enable batman` (again, the password is 1234)
@@ -25,4 +27,64 @@ It is expected that you already [unlocked bootloader](https://forum.xda-develope
 5. To change default password - `sudo passwd droidian'
 5. Reboot
 
-Post-installation fixes and hacks
+## Post-installation fixes and hacks
+While everything should already work, there are some things that you'll probably want to change, maybe for some of those I am already found an answer:
+
+### Get more disk space
+By default the available space is only 8gb. To increase it:
+
+1. Reboot to recovery
+2. Go to terminal
+3. `df -h /data/` to check how much space you can get (the size column)
+4. `e2fsck -f /data/rootfs.img`
+5. `resize2fs /data/rootfs.img 32G` - resizes to 32gb obviously, you can change to the value from the first command from the size column
+6. Reboot to system
+
+### Mobile Data
+Run ```sudo /usr/share/ofono/scripts/list-contexts``` 
+
+It will output details about your APN, which you should use to set up Mobile Data in the Settings app (Access Point Names). After that data should work within GUI. You may need to turn Mobile Data on and off, but usually you just need to wait a little. Right now after reboot you need to turn it off and on again. 
+
+### Move the clock from under the frontal camera
+Create gtk.css file in ~/.config/gtk-3.0/ directory with the following contents:
+```
+.phosh-topbar-clock {
+   margin-left: 75px;
+}
+```
+
+### Waydroid
+Just install waydroid from repo, ```sudo apt install waydroid```
+
+[Official waydroid instructions](https://docs.waydro.id/)
+
+To remove unwanted android apps from phosh app drawer, you can edit corresponding desktop files in ~/.local/share/applications/ directory.
+Add this line in a file of every app you don't want to show in the app drawer:
+```
+NoDisplay=True
+```
+
+
+While camera in droidian does not work on this device, it works in waydroid. But for some reason, it does not work on the first session run, so you need to stop waydroid session and start it again, after that it always worked for me.
+
+### Flatpak
+To use flatpak with flathub, in terminal do:
+
+```
+flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo && flatpak remote-add --user --if-not-exists kdeapps http://distribute.kde.org/kdeapps.flatpakrepo
+```
+
+Add the following to /etc/apt/sources.list.d/phone.list
+```
+deb http://droidian-libhybris.repo.droidian.org/bullseye-flatpak/ bullseye main
+deb http://droidian-halium-wrappers.repo.droidian.org/bullseye-tls-padding-flatpak/ bullseye main
+```
+This will switch to using GPU accelerated flatpaks.
+
+### Default scaling
+If you want, you can change default scaling by editing ```/usr/share/phosh/phoc.ini```
+
+```
+[output:HWCOMPOSER-1]
+scale = 3
+```
