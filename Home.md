@@ -14,7 +14,7 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 1. Reboot into TWRP
 2. Factory reset, format data
 3. Flash (or sideload) Lineage
-4. Flash (or sideload) Droidian rootfs and devtools.
+4. Flash (or sideload) Droidian rootfs (and optionally devtools).
 5. Flash (or sideload) adaptation
 6. Reboot (it can freeze, so you may need to force-reboot by long-pressing power button)
 7. While booting do not press anything. After POCO logo, the Droidian logo will appear very shortly and disappear after a second or two, wait and do not press anything. The password is 1234.
