@@ -84,7 +84,7 @@ To use flatpak with flathub, in terminal do:
 flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo && flatpak remote-add --user --if-not-exists kdeapps http://distribute.kde.org/kdeapps.flatpakrepo
 ```
 
-Add the following to /etc/apt/sources.list.d/phone.list
+Add the following to /etc/apt/sources.list
 ```
 deb http://droidian-libhybris.repo.droidian.org/bullseye-flatpak/ bullseye main
 deb http://droidian-halium-wrappers.repo.droidian.org/bullseye-tls-padding-flatpak/ bullseye main
@@ -100,7 +100,7 @@ scale = 3
 ```
 
 ### Useful/debugging repos for convenience
-Add following to `/etc/apt/sources.list.d/phone.list`
+Add following to `/etc/apt/sources.list`
 ```
 deb http://droidian-stated.repo.droidian.org/bullseye-initial-implementation/ bullseye main
 deb http://droidian-libhybris.repo.droidian.org/bookworm-wayland-egl-displays/ bookworm main
