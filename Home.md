@@ -23,8 +23,7 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 1. Go to Software -> Updates, refresh, download and install updates.
 2. Go to terminal
 3. Enable batman service - `sudo systemctl enable batman` (again, the password is 1234)
-4. Install ssh - `sudo apt install ssh`
-5. To change default password - `sudo passwd droidian`
+4. To change default password - `sudo passwd droidian`
 5. Reboot
 
 ## Post-installation fixes and hacks
