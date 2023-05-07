@@ -1,10 +1,10 @@
 # Installation guide
-It is expected that you already [unlocked bootloader](https://forum.xda-developers.com/t/guide-unlock-root-how-to-unlock-bootloader-flash-arrowos-v11-0-rom-and-root-xiaomi-poco-x3-pro.4267623/) and installed [TWRP](https://dl.twrp.me/vayu/) or maybe any other recovery capable of flashing zips.
+It is expected that you already have [unlocked bootloader](https://forum.xda-developers.com/t/guide-unlock-root-how-to-unlock-bootloader-flash-arrowos-v11-0-rom-and-root-xiaomi-poco-x3-pro.4267623/) and installed [TWRP](https://dl.twrp.me/vayu/) or maybe any other recovery capable of flashing zips.
 
 I'm also making a list of better apps to use, it's small for now, but you can check it out [here](https://github.com/vacuumbeef/droidian-adaptation-vayu/wiki/Apps-list).
 
 ## Preparations
-1. Download Lineage and adaptation from the latest [release](https://github.com/vacuumbeef/droidian-adaptation-vayu/releases).
+1. Download LineageOS rom and adaptation from the latest [release](https://github.com/vacuumbeef/droidian-adaptation-vayu/releases).
 2. Download latest stable Droidian rootfs from [here](https://github.com/droidian-images/droidian/releases) (droidian-OFFICIAL-phosh-phone-rootfs-api30-arm64). You can also download devtools to have additional features, out-of-the-box ssh for example, so it's recommended.
 3. Place everything on your SD card, or just in some directory if you want to adb sideload.
 
