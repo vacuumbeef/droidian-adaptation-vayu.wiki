@@ -13,7 +13,7 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 ## Installation
 1. Reboot into TWRP
 2. Factory reset, format data
-3. Flash Lineage
+3. Flash LineageOS rom
 4. Flash Droidian rootfs (and optionally devtools).
 5. Flash adaptation
 6. Reboot (it can freeze, so you may need to force-reboot by long-pressing power button)
