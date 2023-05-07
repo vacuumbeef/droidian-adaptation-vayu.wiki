@@ -1,7 +1,7 @@
 # Installation guide
 It is expected that you already [unlocked bootloader](https://forum.xda-developers.com/t/guide-unlock-root-how-to-unlock-bootloader-flash-arrowos-v11-0-rom-and-root-xiaomi-poco-x3-pro.4267623/) and installed [TWRP](https://dl.twrp.me/vayu/) or maybe any other recovery capable of flashing zips.
 
-I also making a list of better apps to use, it's small for now, but you can check it out here.
+I also making a list of better apps to use, it's small for now, but you can check it out [here](https://github.com/vacuumbeef/droidian-adaptation-vayu/wiki/Apps-list).
 
 ## Preparations
 1. Download Lineage and adaptation from the latest [release](https://github.com/vacuumbeef/droidian-adaptation-vayu/releases).
