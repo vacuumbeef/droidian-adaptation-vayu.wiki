@@ -61,6 +61,8 @@ To use it you need to download corresponding yaml file from this [repo](https://
 
 Put the yaml file into ~/.local/share/squeekboard/keyboards and it will work immediately. If you don't like it, just remove the file or rename it to something.
 
+And you can make your own, it's amazingly simple.
+
 ### Waydroid
 Just install waydroid from repo, ```sudo apt install waydroid```
 
