@@ -47,11 +47,11 @@ It will output details about your APN, which you should use to set up Mobile Dat
 ### Move the clock from under the frontal camera
 Create gtk.css file in `~/.config/gtk-3.0/` directory with the following contents:
 
-`
+```
 .phosh-topbar-clock {
    margin-left: 75px;
 }
-`
+```
 
 ### Wider keyboard with comma on the main view
 I made slightly customized us and ru layouts for squeekboard.
@@ -97,4 +97,12 @@ If you want, you can change default scaling by editing ```/usr/share/phosh/phoc.
 ```
 [output:HWCOMPOSER-1]
 scale = 3
+```
+
+### Useful/debugging repos for convenience
+Add following to `/etc/apt/sources.list.d/phone.list`
+```
+deb http://droidian-stated.repo.droidian.org/bullseye-initial-implementation/ bullseye main
+deb http://droidian-libhybris.repo.droidian.org/bookworm-wayland-egl-displays/ bookworm main
+deb http://droidian-droidian-quirks.repo.droidian.org/bookworm-webkit-accel/ bookworm main
 ```
