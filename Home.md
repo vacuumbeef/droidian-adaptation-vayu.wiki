@@ -59,7 +59,7 @@ It's a little wider than original, so it extends to the edges of the screen and 
 
 To use it you need to download corresponding yaml file from this [repo](https://github.com/vacuumbeef/squeekboard-custom-layouts/tree/main).
 
-Put the yaml file into ~/.local/share/squeekboard/keyboards and it will work immediately. If you don't like it, just remove the file or rename it to something.
+Put the yaml file into `~/.local/share/squeekboard/keyboards` and it will work immediately. If you don't like it, just remove the file or rename it to something.
 
 And you can make your own, it's amazingly simple.
 
