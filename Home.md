@@ -16,7 +16,7 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 3. Flash LineageOS rom
 4. Flash Droidian rootfs (and optionally devtools).
 5. Flash adaptation
-6. Reboot (it can freeze, so you may need to force-reboot by long-pressing power button)
+6. Reboot
 7. While booting do not press anything. After POCO logo, the Droidian logo will appear very shortly and disappear after a second or two, wait and do not press anything. The password is 1234.
 
 ### After install
@@ -24,7 +24,7 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 2. Go to terminal
 3. Enable batman service - `sudo systemctl enable batman` (again, the password is 1234)
 4. To change default password - `sudo passwd droidian`
-5. Reboot
+5. Reboot (it can freeze, so you may need to force-reboot by long-pressing power button)
 
 ## Post-installation fixes and hacks
 While everything should already work, there are some things that you'll probably want to change, maybe for some of those I am already found an answer:
