@@ -24,7 +24,7 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 2. Go to terminal
 3. Enable batman service - `sudo systemctl enable batman` (again, the password is 1234)
 4. Install ssh - `sudo apt install ssh`
-5. To change default password - `sudo passwd droidian'
+5. To change default password - `sudo passwd droidian`
 5. Reboot
 
 ## Post-installation fixes and hacks
@@ -41,17 +41,17 @@ By default the available space is only 8gb. To increase it:
 6. Reboot to system
 
 ### Mobile Data
-Run ```sudo /usr/share/ofono/scripts/list-contexts``` 
+Run `sudo /usr/share/ofono/scripts/list-contexts` 
 
 It will output details about your APN, which you should use to set up Mobile Data in the Settings app (Access Point Names). After that data should work within GUI. You may need to turn Mobile Data on and off, but usually you just need to wait a little. Right now after reboot you need to turn it off and on again. 
 
 ### Move the clock from under the frontal camera
-Create gtk.css file in ~/.config/gtk-3.0/ directory with the following contents:
-```
+Create gtk.css file in `~/.config/gtk-3.0/` directory with the following contents:
+`
 .phosh-topbar-clock {
    margin-left: 75px;
 }
-```
+`
 
 ### Waydroid
 Just install waydroid from repo, ```sudo apt install waydroid```
