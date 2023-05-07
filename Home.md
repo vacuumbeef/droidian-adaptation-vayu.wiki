@@ -47,6 +47,7 @@ It will output details about your APN, which you should use to set up Mobile Dat
 
 ### Move the clock from under the frontal camera
 Create gtk.css file in `~/.config/gtk-3.0/` directory with the following contents:
+
 `
 .phosh-topbar-clock {
    margin-left: 75px;
