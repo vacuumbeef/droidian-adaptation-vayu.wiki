@@ -63,6 +63,9 @@ Put the yaml file into `~/.local/share/squeekboard/keyboards` and it will work i
 
 And you can make your own, it's amazingly simple.
 
+### Camera
+While camera works, it works only after you open, close, open again the Camera app. And it is in wrong orientation.
+
 ### Waydroid
 Just install waydroid from repo, ```sudo apt install waydroid```
 
@@ -75,7 +78,7 @@ NoDisplay=True
 ```
 
 
-While camera in droidian does not work on this device, it works in waydroid. But for some reason, it does not work on the first session run, so you need to stop waydroid session and start it again, after that it always worked for me.
+Camera does not work on the first session run, so you need to stop waydroid session and start it again, after that it always worked for me.
 
 ### Flatpak
 To use flatpak with flathub, in terminal do:
