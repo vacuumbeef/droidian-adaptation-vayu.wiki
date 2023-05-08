@@ -1,5 +1,6 @@
 ## Video
-* Celluloid - The only app from what I tested that really works well. Though it has a problem with wrong colors. I think it can be fixed.
+* Clapper - simple video player, it just works.
+* Celluloid - Works very well, but it has a problem with wrong colors. I think it can be fixed.
 
 ## Messaging
 ### Matrix
