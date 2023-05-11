@@ -15,7 +15,7 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 2. Factory reset, format data
 3. Flash LineageOS rom
 4. Flash Droidian rootfs (and optionally devtools).
-5. Flash adaptation
+5. Flash droidian-adaptation-vayu
 6. Reboot
 7. While booting do not press anything. After POCO logo, the Droidian logo will appear very shortly and disappear after a second or two, wait and do not press anything. The password is 1234.
 
