@@ -21,13 +21,21 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 
 ### After install
 1. Go to Software -> Updates, refresh, download and install updates.
-2. Go to terminal
-3. Enable batman service - `sudo systemctl enable batman` (again, the password is 1234)
-4. To change default password - `sudo passwd droidian`
-5. Reboot (it can freeze, so you may need to force-reboot by long-pressing power button)
+2. Reboot (it can freeze, so you may need to force-reboot by long-pressing power button)
 
-## Post-installation fixes and hacks
-While everything should already work, there are some things that you'll probably want to change, maybe for some of those I am already found an answer:
+To change default password - `sudo passwd droidian` in terminal
+
+Starting with the new version of adaptation **(11.05.23)**, almost all fixes mentioned in the next section are already applied out of the box. 
+The things user still may want to do:
+* Resize rootfs
+* Add flathub into flatpak
+* Install waydroid
+
+
+## Fixes and hacks
+
+### Power saving mode when the screen is off
+Enable batman service - `sudo systemctl enable batman` (again, the password is 1234)
 
 ### Get more disk space
 By default the available space is only 8gb. To increase it:
@@ -77,8 +85,6 @@ Add this line in a file of every app you don't want to show in the app drawer:
 NoDisplay=True
 ```
 
-
-Camera does not work on the first session run, so you need to stop waydroid session and start it again, after that it always worked for me.
 
 ### Flatpak
 To use flatpak with flathub, in terminal do:
