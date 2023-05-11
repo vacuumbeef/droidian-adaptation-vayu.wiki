@@ -30,9 +30,9 @@ Sometimes on the first boot there can be no sound and keyboard - just reboot by 
 **Starting with the new version of adaptation (11.05.23), almost all fixes mentioned in the next section are already applied out of the box.** 
 
 The things user still may want to do:
-* Resize rootfs
-* Add flathub into flatpak
-* Install waydroid
+* [Resize rootfs](https://github.com/vacuumbeef/droidian-adaptation-vayu/wiki#get-more-disk-space)
+* [Add flathub into flatpak](https://github.com/vacuumbeef/droidian-adaptation-vayu/wiki#flatpak)
+* [Install waydroid](https://github.com/vacuumbeef/droidian-adaptation-vayu/wiki#waydroid)
 
 
 ## Fixes and hacks
