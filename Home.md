@@ -25,6 +25,8 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 
 To change default password - `sudo passwd droidian` in terminal
 
+Sometimes on the first boot there can be no sound and keyboard - just reboot by longpress.
+
 **Starting with the new version of adaptation (11.05.23), almost all fixes mentioned in the next section are already applied out of the box.** 
 
 The things user still may want to do:
