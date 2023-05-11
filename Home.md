@@ -20,15 +20,14 @@ I'm also making a list of better apps to use, it's small for now, but you can ch
 7. While booting do not press anything. After POCO logo, the Droidian logo will appear very shortly and disappear after a second or two, wait and do not press anything. The password is 1234.
 
 ### After install
-1. Go to Software -> Updates, refresh, download and install updates.
-2. Reboot (it can freeze, so you may need to force-reboot by long-pressing power button)
+1. Go to terminal - `rm ~/.local/share/keyrings/*`
+2. Go to Software -> Updates, refresh, download and install updates.
+3. Reboot (it can freeze, so you may need to force-reboot by long-pressing power button)
 
 To change default password - `sudo passwd droidian` in terminal
 
 Sometimes on the first boot there can be no sound and keyboard - just reboot by longpress.
 
-After the boot do:
-`rm ~/.local/share/keyrings/login.keyring`
 
 **Starting with the new version of adaptation (11.05.23), almost all fixes mentioned in the next section are already applied out of the box.** 
 
