@@ -1,3 +1,12 @@
+# OUTDATED
+
+**Proceed to the new [wiki](https://github.com/droidian-vayu/device-page/wiki) for the proper Droidian port**
+
+# EVERYTHING BEHIND THIS LINE IS OBSOLETE
+
+
+
+
 # Installation guide
 It is expected that you already have [unlocked bootloader](https://forum.xda-developers.com/t/guide-unlock-root-how-to-unlock-bootloader-flash-arrowos-v11-0-rom-and-root-xiaomi-poco-x3-pro.4267623/) and installed [TWRP](https://dl.twrp.me/vayu/) or maybe any other recovery capable of flashing zips.
 
